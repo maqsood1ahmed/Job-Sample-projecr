@@ -26,6 +26,9 @@ const Navbar = () => {
                 <NavLink to='/jobs' className={linkClass}>
                   Jobs
                 </NavLink>
+                <NavLink to='/jobs-table-view' className={linkClass}>
+                  Jobs Table View
+                </NavLink>
                 <NavLink to='/add-job' className={linkClass}>
                   Add Job
                 </NavLink>
